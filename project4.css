@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+.wrapper{
+    width: 100%;
+    position: relative;
+}
+.instacontainer{
+        height: 100vh;
+        width: 100%;
+        background-color: black;
+        display: flex;
+    }
+.left{
+    height: 100%;
+    width: 30%;
+    background-color:purple;
+    position: fixed;
+    
+}
+.right{
+    height: 100%;
+    width:70%;
+    background-color:azure;
+    position: fixed; 
+    right: 0;
+    
+}
+.topnav{
+    height: 10vh;
+    width: 100%;
+    background-color: aqua;
+    position: fixed;
+    display: flex;
+}
+.nav{
+    width: calc(80%/2);
+    height: 100%;
+    background-color: #F6F6F6;
+}
+.topnavleft{
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+}
+.topnavleft input{
+    width: 350px;
+   padding: 10px 10px;
+    border-radius: 50px;
+   border: 1px solid #fff;
+}
+.topnavright {
+   display: flex;
+   align-items: center;
+   justify-content: end;
+   padding-right: 20px;
+   gap: 10px;
+}
+.topnavright button{
+    padding: 10px 20px;
+    border-radius: 50px;
+    border: none;
+    background-color: #DF0D73;
+    color: white;
+    font-size: 17px;
+}
+.topnavright i{
+    font-size: 20px;
+}
+.bottomnav{
+    width: 100%;
+    background-color: #F6F6F6;
+    position: fixed;
+    top: 10%;
+    font-size: 26px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 20px;
+    flex-direction: column;
+    display: flex;
+
+}
+.bottomnav p{
+    margin-bottom: 10px;
+}
+.storiescontainer{
+    height: 10vh;
+   
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    overflow: auto;
+    scrollbar-width: none;
+}
+.storycontainer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 5px;
+    gap: 2px;
+    flex-shrink: 0;
+}
+.storycontainer{
+    height: 100%;
+    width: 90px;
+    
+}
+.storycontainer p{
+font-size: px;
+}
+.storycircle{
+    height: 50px;
+    width: 50px;
+    border: 2px solid #DF0D73;
+    border-radius: 50%;
+}
+.storycircle img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position:center;
+    border-radius: 50px;
+}
+.topl{
+    height:50%;
+    width:100%;
+    background-color: aquamarine;
+    position: fixed;
+}
+.bottoml{
+    height:100%;
+    top:
+    width:100%;
+    background-color: pink;
+}
+.toptop{
+    height:17%;
+    width:100%;
+    background-color: burlywood;
+}
+.topbottom{
+    height:40%;
+    width:100%;
+   
+    background-color: rgb(204, 223, 185);
+}
+.topbottom2{
+    width:100%:;
+    height:
+}
+.topbottom3{
+
+}
+
+
+
